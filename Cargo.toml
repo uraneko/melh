@@ -1,0 +1,11 @@
+[package]
+name = "melh"
+version = "0.1.0"
+edition = "2024"
+
+[[example]]
+name = "basic"
+path = "examples/basic.rs"
+
+[dependencies]
+rand = "0.9.2"
